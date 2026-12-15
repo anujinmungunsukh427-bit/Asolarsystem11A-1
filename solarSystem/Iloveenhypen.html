@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    @media screen and (max-width: 400px) {
+        h1 {
+            color: blue;
+        }
+        body {
+            background-color: grey;
+        }
+        .container {
+            flex-direction: column;
+        }
+    } 
+    .container {
+        width: 100vw;
+        height: 100vh;
+        background-color: grey;
+        display: flex;
+        gap: 50px;
+    }
+    .boxA {
+        width: 200px;
+        height: 200px;
+        background-color: blueviolet;
+    }
+    .boxB {
+        width: 200px;
+        height: 200px;
+        background-color: green;
+    }
+    </style>
+</head>
+<body>
+    <h1>I love enhypen</h1>
+    <div class="container">
+        <div class="boxA"></div>
+        <div class="boxB"></div>
+    </div>
+</body>
+</html>

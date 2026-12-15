@@ -1,0 +1,114 @@
+body {
+    background-image: url("./download.webp");
+    background-size: cover;
+    color: white;
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 30px;
+    font-weight: bold;
+    gap: 200px;
+    padding: 40px 80px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a:hover {
+    color: grey;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    /* flex: 1; */
+}
+
+.main img {
+    width: 310px;
+}
+
+.desc {
+    max-width: 350px;
+}
+
+.specs span {
+    font-weight: bold;
+    color: gray;
+    letter-spacing: 4px;
+    font-size: 35px;
+}
+
+.specs div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info h1 {
+    font-size: 50px;
+    color: gray;
+}
+
+.specs {
+    display: flex;
+    gap: 20px;
+}
+
+.main p {
+    font-size: 30px;
+}
+
+.specs strong {
+    font-size: 30px;
+}
+
+@media screen and (max-width: 400px) {
+    .main {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .menu {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
